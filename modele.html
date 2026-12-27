@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NORDLYS : télécharger le jeu</title>
+<meta name="description" content="Rallye de nuit sous la neige, seul ou jusqu'à quatre. Gratuit, pour Windows et Mac.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="img/icone.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div>
+  <h1>NORDLYS</h1>
+  <p>Seul la nuit sur une route enneigée sans fin, ou jusqu'à quatre dans une forêt immense.</p>
+  <div class="choix">
+    <a class="dl" href="{{base}}/NORDLYS-Windows.zip">Télécharger pour Windows</a>
+    <a class="dl" href="{{base}}/NORDLYS-Mac.zip">Télécharger pour Mac</a>
+  </div>
+  <p class="meta">Version {{version}}, gratuite. Windows 64 bits : {{twin}} Mo. Mac à puce Apple avec macOS 27 : {{tmac}} Mo.</p>
+</div></header>
+<main>
+  <p class="note">Le jeu est encore en cours de création. <b>La version Windows n'a pas encore été essayée sur un vrai PC</b> : si elle ne démarre pas chez toi, dis-le-nous.</p>
+  <section><h2>En images</h2><div class="vues">
+    <figure><img src="img/cockpit.jpg" width="1600" height="900" alt="Vue intérieure de nuit : le volant, les cadrans allumés et la route enneigée dans les phares" loading="lazy"><figcaption>La vue intérieure</figcaption></figure>
+    <figure><img src="img/amis.jpg" width="1600" height="900" alt="Plusieurs voitures roulent ensemble sur une route de forêt enneigée" loading="lazy"><figcaption>La forêt, à plusieurs</figcaption></figure>
+    <figure><img src="img/garage.jpg" width="1600" height="900" alt="Écran du garage avec le choix de la voiture" loading="lazy"><figcaption>Le garage</figcaption></figure>
+  </div></section>
+  <div class="cols">
+    <section><h2>Lancer sur Windows</h2><ol>
+      <li>Clic droit sur le fichier téléchargé, puis <b>Extraire tout</b>.</li>
+      <li>Ouvre le dossier, puis double-clique sur <b>NORDLYS.exe</b>.</li>
+      <li>Le jeu n'est pas signé. Si Windows affiche « Windows a protégé votre ordinateur », clique sur <b>Informations complémentaires</b>, puis <b>Exécuter quand même</b>.</li></ol></section>
+    <section><h2>Lancer sur Mac</h2><ol>
+      <li>Ouvre le fichier téléchargé, puis glisse <b>NORDLYS Metal</b> dans Applications.</li>
+      <li>Double-clique dessus. Le jeu n'est pas signé, donc macOS le bloque la première fois.</li>
+      <li>Va dans <b>Réglages Système</b>, <b>Confidentialité et sécurité</b>, puis clique sur <b>Ouvrir quand même</b>.</li></ol></section>
+    <section><h2>Jouer à plusieurs</h2><ul>
+      <li>Tout le monde prend la même version. Mac et Windows jouent ensemble.</li>
+      <li>L'un de vous ouvre <b>Jouer à plusieurs</b>, crée la partie et donne son adresse aux autres.</li>
+      <li>À distance, installez tous Tailscale (gratuit) et partagez le même réseau.</li>
+      <li>Si l'ordinateur demande l'accès au réseau, accepte.</li></ul></section>
+    <section><h2>Tes données</h2><p>Tes réglages, tes records et ton pseudo restent sur ton ordinateur. En partie à plusieurs, ton pseudo et ta voiture sont envoyés aux joueurs de la partie, et à personne d'autre.</p></section>
+  </div>
+  <details><summary>Vérifier les fichiers téléchargés</summary>
+    <p>Empreinte SHA-256 de NORDLYS-Windows.zip :<br><code>{{swin}}</code></p>
+    <p>Empreinte SHA-256 de NORDLYS-Mac.zip :<br><code>{{smac}}</code></p></details>
+</main>
+<footer>NORDLYS {{version}}. <a href="LICENCES.txt">Licences</a></footer>
+</body>
+</html>
